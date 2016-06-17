@@ -1,7 +1,3 @@
-
-**Glossary:**
-
-
 **Audio Engine:** An audio engine is designed to play audio through speakers or headphones with the specific audio depending on several variables.
 
 
