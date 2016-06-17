@@ -1,13 +1,17 @@
-**Name:**
+**Name:** Activatable
 
-**Location:**
+**Location:** com.base.engine.components.attachments
 
-**Header:**
+**Header:** public interface Activatable
 
-**Extends:**
+**Extends:** N/A
 
-**Implements:**
-
-**Engines:**
+**Engines:** N/A
 
 **Methods:**
+
+    boolean isActive()  //Returns the activeness of a object/component
+    void activate()     //Activates an object/component
+    void deactivate(    //Deactivates an object/component
+    void toggleActive() //Toggles the activeness of an object/component
+    void setActive(boolean)     //Sets the activeness of an object/component
