@@ -108,6 +108,37 @@ Congratulations! If you followed along you should now know the basics of how to 
 **Code:**
 *_SimpleTimerObject.java_
 
-        import com.base.engine.core.GameObject;
+    import com.base.engine.core.GameObject;
 
-        public class SimpleTimerObject extends GameObject
+    public class SimpleTimerObject extends GameObject
+    {
+        SimpleTimerComponent component;
+        
+        public SimpleTimerObject(){
+            component = new SimpleTimerComponent();
+            this.addComponent(component);
+        }
+
+        public getComponentsTime(){
+            return component.getTime();
+        }
+    }
+
+*_SimpleTimerComponent.java_
+
+    import com.base.engine.components.GameComponent;
+    import com.base.engine.components.attachments.Updatable;
+
+    public class SimpleTimerComponent extends GameComponent implements Updatable
+    {
+        private float time;
+        
+        public float getTime(){
+            return time;
+        }
+
+        public int update(float frameTime){
+            time += frameTime;
+            System.out.println(“Time: “ + this.getTime());
+        }
+    }
