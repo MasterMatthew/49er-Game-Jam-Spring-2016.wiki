@@ -2,3 +2,4 @@
 
 **Core:**
 * [Activatable](Activatable)
+* [Component Attachment](Component Attachment)
