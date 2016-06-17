@@ -106,6 +106,7 @@ System.out.println(“Time: “ + this.getTime()) to the update method and then 
 Congratulations! If you followed along you should now know the basics of how to create your own objects and components for the engine!
 
 **Code:**
+
 *_SimpleTimerObject.java_
 
     import com.base.engine.core.GameObject;
