@@ -4,7 +4,7 @@
 
 **Header:** public interface Updatable extends ComponentAttachment
 
-**Extends:** ComponentAttachment
+**Extends:** [ComponentAttachment](Component Attachment)
 
 **Engines:** [Core Engine](Core Engine)
 
