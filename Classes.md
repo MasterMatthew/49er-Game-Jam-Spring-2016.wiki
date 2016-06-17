@@ -4,7 +4,7 @@
         returnType methodName(ParameterTypes)   //Info
 
 **Core:**
-[Game Object](Game Object)
+* [Game Object](Game Object)
 
    
 
