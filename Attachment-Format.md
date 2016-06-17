@@ -6,8 +6,6 @@
 
 **Extends:**
 
-**Implements:**
-
 **Engines:**
 
 **Methods:**
