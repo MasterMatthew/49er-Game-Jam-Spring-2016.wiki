@@ -1,11 +1,11 @@
-**Name:**
+**Name:**  (Name in code)
 
-**Location:**
+**Location:**  (The package that the .java file located in)
 
-**Header:**
+**Header:**  (Header found in the code)
 
-**Extends:**
+**Extends:**  (Class extended)
 
-**Engines:**
+**Engines:**  (The engines that use this attachment)
 
-**Methods:**
+**Methods:**  (Any Important methods)
