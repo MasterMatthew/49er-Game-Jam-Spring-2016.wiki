@@ -5,6 +5,7 @@
 
 
 **Game Object:**
+
     GameObject- implements Activatable
         GameObject()   //Creates the object
         void addChild(GameObject)   //adds a child to the object
