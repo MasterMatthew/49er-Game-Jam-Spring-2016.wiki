@@ -6,4 +6,4 @@
 
 **Extends:**  (Interface extended)
 
-**Methods:**  (Any important Methods)
+**Methods:**  (Any important methods)
