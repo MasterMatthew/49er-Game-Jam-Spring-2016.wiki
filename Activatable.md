@@ -6,8 +6,6 @@
 
 **Extends:** N/A
 
-**Engines:** All
-
 **Methods:**
 
     boolean isActive()  //Returns the activeness of a object/component
