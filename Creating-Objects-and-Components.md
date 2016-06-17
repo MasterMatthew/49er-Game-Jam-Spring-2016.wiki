@@ -19,9 +19,9 @@ I will create these instructions along side an example for easier understanding.
 
 2. Next, our object class will extend the class GameObject. You will probably have to import the GameObject class. The object could also extend from a class that extends from GameObject, as long as the class is an instance of a GameObject.
 
-    import com.base.engine.core.GameObject;
+        import com.base.engine.core.GameObject;
 
-    public class SimpleTimerObject extends GameObject
+        public class SimpleTimerObject extends GameObject
 
 
 3. Now that our object is set up we will make our component. You can create a new class file or include the component in the object’s file (It is a good idea to place new component files in the com.base.engine.components package). We will go ahead and make a new file named SimpleTimerComponent.
