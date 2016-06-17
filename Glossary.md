@@ -1,4 +1,4 @@
-**Audio Engine:** An audio engine is designed to play audio through speakers or headphones with the specific audio depending on several variables.
+**[Audio Engine](Audio Engine):** An audio engine is designed to play audio through speakers or headphones with the specific audio depending on several variables.
 
 
 **Component:** Components are taken by one or more sub-engines and then have certain functions applied to them based on their component attachments.
