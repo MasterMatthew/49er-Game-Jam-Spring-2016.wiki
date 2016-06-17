@@ -4,11 +4,9 @@
         returnType methodName(ParameterTypes)   //Info
 
 
-GameObject- implements Activatable
-
-        new GameObject()   //Creates the object
-
-
+**Game Object:**
+    GameObject- implements Activatable
+        GameObject()   //Creates the object
         void addChild(GameObject)   //adds a child to the object
 
 void removeChild(GameObject)   //removes a child from the object
