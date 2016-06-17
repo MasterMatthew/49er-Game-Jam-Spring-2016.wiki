@@ -1,3 +1,3 @@
 **Guides**
 
-*[Creating Objects and Components](link)
+[Creating Objects and Components](link)
