@@ -1,6 +1,6 @@
 **Example:**
-`Class extends Class implements Interface`
-` returnType methodName(ParameterTypes)   //Info`
+`Class extends Class implements Interface
+ returnType methodName(ParameterTypes)   //Info`
 
 
 GameObject- implements Activatable
