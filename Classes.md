@@ -1,4 +1,4 @@
-**Example:** [Example Class](Example Class)
+**Example:** [Class Format](Class Format)
 
     Class extends Class implements Interface
         returnType methodName(ParameterTypes)   //Info
