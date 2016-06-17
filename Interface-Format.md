@@ -1,9 +1,9 @@
 **Name:**  (Name in code)
 
-**Location:**  (
+**Location:**  (The package that the .java file located in)
 
-**Header:**
+**Header:** (Header found in the code)
 
-**Extends:**
+**Extends:**  (Interface extended)
 
-**Methods:**
+**Methods:**  (Any important Methods)
