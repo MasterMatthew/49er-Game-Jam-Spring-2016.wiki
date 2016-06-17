@@ -10,4 +10,4 @@
 
 **Methods:**
 
-    int update(float delta)   //updates the component using delta where delta is the time between the current frame and the last
+    int update(float delta)   //updates the component using delta where delta is the time between frames
