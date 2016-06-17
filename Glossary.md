@@ -4,7 +4,7 @@
 **Component:** Components are taken by one or more sub-engines and then have certain functions applied to them based on their component attachments.
 
 
-**Component Attachment:** A component attachment is an interface extending from ComponentAttachment that tells the engine what kind of functions are suppose to be applied to a component.
+**[Component Attachment](Component Attachments):** A component attachment is an interface extending from ComponentAttachment that tells the engine what kind of functions are suppose to be applied to a component.
 
 
 **Engine:** An engine loops continuously while a program runs and manages all input and output and various other tasks the program needs.
