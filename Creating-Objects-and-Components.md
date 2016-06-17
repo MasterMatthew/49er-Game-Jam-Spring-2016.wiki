@@ -31,7 +31,10 @@ I will create these instructions along side an example for easier understanding.
 
 4. Next, we must make our component extend GameComponent (or a class that is an instance of GameComponent). In addition, you should also implement any Component Attachments that will be needed. Component Attachments allow the sub-engines to collect the Component and apply appropriate functions. In our example we will be using the Component Attachment “Updatable.” This will allow our component to be updated every frame with the time between frames.
 
+        import com.base.engine.components.GameComponent;
+        import com.base.engine.components.attachments.Updatable;
 
+        public class SimpleTimerComponent extends GameComponent implements Updatable
 
 
 
