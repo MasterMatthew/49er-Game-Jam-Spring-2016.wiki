@@ -1,14 +1,14 @@
 
-Animation Engine: The animation engine animates meshes to make them look more alive.
+**Animation Engine:** The animation engine animates meshes to make them look more alive.
 
-•Provides animation
-
-
-•NOTE: the animation engine is untested and may not work!
+* Provides animation
 
 
+* NOTE: the animation engine is untested and may not work!
 
-Audio Engine: The audio engine manages all sounds, music, and effects in the game world.
+
+
+**Audio Engine:** The audio engine manages all sounds, music, and effects in the game world.
 
 •Provides audio
 
