@@ -22,5 +22,5 @@
 **[Sub-Engine](Sub-Engines):** A sub engine is an engine designed to do one or more specialized tasks within the main engine.
 
 
-**Video Game Engine:** A video game engine is a special type of engine made to create a video game. Most video game engines will include various sub-engines; common sub-engines include rendering engine, physics engine, and audio engine.
+**Video Game Engine:** A video game engine is a special type of engine made to create video games. Most video game engines will include various sub-engines; common sub-engines include rendering engine, physics engine, and audio engine.
 
