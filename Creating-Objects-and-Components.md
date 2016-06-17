@@ -12,7 +12,7 @@ The engine uses an Object-Component system; meaning that almost everything in th
 
 I will create these instructions along side an example for easier understanding.The example will cover the creation of a simple timer object and component.
 
-1 First, start off by creating a new class for our object. You will probably want to place this file in the “game” package (Not to be confused with the “com.base.game” package). For the example we will name it SimpleTimerObject.
+1  First, start off by creating a new class for our object. You will probably want to place this file in the “game” package (Not to be confused with the “com.base.game” package). For the example we will name it SimpleTimerObject.
 
 
 
