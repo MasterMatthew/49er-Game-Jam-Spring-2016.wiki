@@ -4,7 +4,7 @@
 
 **Header:**  (Header found in the code)
 
-**Extends:**  (Class extended)
+**Extends:**  (Interface extended)
 
 **Engines:**  (The engines that use this attachment)
 
