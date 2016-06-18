@@ -4,6 +4,8 @@
 
 **Purpose:**  This sub-engine provides the game with audio.
 
-**Component Attachments:**  N/A
+**Component Attachments:**  [Audible](Audible)
 
-**Methods:**  N/A
+**Methods:** 
+
+    void play()   //Plays all audible components
